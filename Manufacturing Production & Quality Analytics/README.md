@@ -80,4 +80,25 @@ Manufacturing Production & Quality Analytics/
       |_ Gold_validation
 ```
 ## 🔄Project workflow:
-
+![Project workflow](Images/Manufacturing_workflow.png)
+## Business Insights
+The analytics solutions aims to help manufacturing businesses:
+- Identify production trends and performance gaps.
+- Monitor defective products and quality variation.
+- Identify machines with higher downtime.
+- Compare actual production against planned targets.
+- Improve operational efficiency and reduce manufacturing losses.
+## Project Outcomes
+- Developed a structured data processing workflow.
+- Implemented Bronze, Silver, Gold data layers.
+- Improved data consistency through transformation and validation.
+- Generated production and quality performance metrics.
+- Prepared structured datasets for business intelligence and reporting.
+## Conclusion
+This project demonstrate how data engineering techniques can transform raw manufacturing data into meaningful business insights.
+By implementing a scalable data pipeline with databricks, Pyspark, SQL, and Delta Lake, manufacturing organizations can monitor production performance, improve product quality, reduce operational inefficiencies, and make data-driven decisions.
+## Author
+**Lakshmi Swetha**
+Aspiring Data Engineer | Data Analytics Enthusiast
+Githud:
+LinkedIn:
