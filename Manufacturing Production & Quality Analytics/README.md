@@ -56,6 +56,28 @@ Without a centralized data pipeline, businesses may struggle to:
 - Quality Analysis.
 - Downtime Analysis.
 - Prepare business-level dataset for reporting.
+## 📂 Project Structure
 
-
+```text
+Manufacturing Production & Quality Analytics/
+|
+├── README.md
+├── Data/
+     |_ machines.csv
+     |_ machine_downtime.csv
+     |_ production.csv
+     |_ quality_inspection.csv                  # sample dataset
+├── ETL pipeline/
+     ├── Manufacturing_transformation/
+            |__ Bronze_manufacturing.py
+            |__ Silver_manufacturing.py
+            |__ Gold_manufacturing.py
+├── Docs/                      # case study
+└── Images/                    # architecture, workspace structure and pipeline lineage
+|__ Validation/                # to check the records
+      |_ Bronze_validation
+      |_ Silver_validation
+      |_ Gold_validation
+```
+## 🔄Project workflow:
 
