@@ -23,4 +23,15 @@ Without a centralized data pipeline, businesses may struggle to:
 7. Build a Lakeflow SDP pipeline.
 8. Orchestrate execution using Databricks Workflows.
 9. Build an AI/BI Dashboard.
+## 🛠Technologies used
+| Technology | Purpose |
+|-----------|-------|
+| Databricks | Data Engineering Platform |
+| PySpark | Data Transformation|
+| SQL | Data analysis and querying |
+|Medallion Architecture | Data organization | 
+| AI/BI Dashboard | Data visualization |
+## Data Architecture
+[Data Architecture](Images/Manufacturing_architecture.png)
+
 
