@@ -32,6 +32,30 @@ Without a centralized data pipeline, businesses may struggle to:
 |Medallion Architecture | Data organization | 
 | AI/BI Dashboard | Data visualization |
 ## Data Architecture
-[Data Architecture](Images/Manufacturing_architecture.png)
+![Data Architecture](Images/Manufacturing_architecture.png)
+## Bronze layer: Raw ingestion
+- Read all four CSV files using Auto Loader.
+- Keep source columns as strings.
+- Do not trim or standardize source values.
+- Add ingestion_timestamp.
+- Add source_file_name.
+- Store the results as Delta streaming tables.
+## Silver layer: Cleansing and Validation
+- The Silver layer prepares reliable records for analytics.
+- For each source, the pipeline creates:
+    1. A validated staging table.
+    2. A valid records table.
+    3. A rejected records table.
+- The validated staging table contains all records and a validation status. The valid and rejected tables are created from that staging table.
+- This avoids repeating the same cleaning and validation logic in two independent branches.
+## Gold layer :  Manufacturing Analytics
+- The Gold layer contains aggregated tables for reporting and dashboard development.
+- All Gold tables use validated Silver data.
+- Calculate the daily production.
+- Machine performance.
+- Quality Analysis.
+- Downtime Analysis.
+- Prepare business-level dataset for reporting.
+
 
 
