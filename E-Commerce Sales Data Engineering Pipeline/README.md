@@ -7,4 +7,28 @@ The implementation is being developed using Lakeflow Spark Declarative Pipelines
 - Silver: string cleaning, standardization, blank-to-NULL normalization, type conversion and order amount calculation; final tables silver_orders and silver_orders_rejected.
 - Gold: delivered-orders preparation plus city, category, product and payment aggregations; order summary and sales summary still to be implemented.
 ## Technology and Architecture
-![Technology and Architecture](Images/E-commerce_architecture.png)
+![Technology and Architecture](Images/E-Commerce_architecture.png)
+## Technology stack
+| Component | Used for |
+|-----------|-----------|
+| Databricks Free Edition | Development and Execution Platform |
+| Lakeflow Spark Declarative Pipeline | Declarative definition and management of pipeline tables |
+| Apache Spark/ PySpark | Transformation logic (Python) |
+| Auto Loader (cloudFiles) | Incremental file ingestion from the landing folder |
+| Delta tables | Storage, managed by the Lakeflow pipeline |
+| Unity Catalog volume | Landing location for CSV files |
+## Medallion layer summary
+### Bronze layer:
+- Raw source records with ingestion metadata.
+- Table: bronze_orders_sdp
+### Silver layer:
+- Cleaned, standardized, typed, validated records.
+- Table: Silver_orders, silver_orders_rejected
+### Gold layer:
+- Business aggregates and KPIs.
+- Tables: gold_city_sales, gold_category_sales, gold_product_sales, gold_payment_analysis, gold_order_summary, gold_sales_summary
+
+
+
+
+
