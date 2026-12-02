@@ -57,6 +57,12 @@ E-Commerce Sales Data Engineering Pipeline/
 |__ Dashboards/                # dashboards
 ```
 ## Project outcome:
-
+- Developed a structured data processing workflow.
+- Implemented Bronze, Silver, Gold data layers.
+- Improved data consistency through transformation and validation.
+- Generated sales metrics.
+- Prepared structured datasets for business intelligence and reporting.
+## Business insights:
+- 
 
 
