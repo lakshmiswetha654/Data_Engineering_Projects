@@ -75,5 +75,5 @@ This project helps the organizations:
 It is a beginner level project to understand the work of data engineer how he change the raw data into meaningful business insights. By implementing data pipeline with databricks, PySpark, and Delta Lake. By this the organization can monitor the sales, and improve the product quality, and also make data-driven decisions.
 ## Author:
 **Lakshmi Swetha** Aspiring Data Engineer | Data Analytics Enthusiast
-- GitHub:
-- LinkedIn:
+- GitHub:https://github.com/lakshmiswetha654/Data_Engineering_Projects/tree/main/E-Commerce%20Sales%20Data%20Engineering%20Pipeline
+- LinkedIn:https://www.linkedin.com/in/lakshmi-swetha-211148321/
