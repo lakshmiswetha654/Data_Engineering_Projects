@@ -23,7 +23,7 @@ The implementation is being developed using Lakeflow Spark Declarative Pipelines
 - Table: bronze_orders_sdp
 ### Silver layer:
 - Cleaned, standardized, typed, validated records.
-- Table: Silver_orders, silver_orders_rejected
+- Table: Silver_orders_sdp, silver_orders_typed
 ### Gold layer:
 - Business aggregates and KPIs.
 - Tables: gold_city_sales, gold_category_sales, gold_product_sales, gold_payment_analysis, gold_order_summary, gold_sales_summary
@@ -45,15 +45,18 @@ E-Commerce Sales Data Engineering Pipeline/
 ├── Data/
      |_ e-commerce.csv                  # sample dataset
 ├── ETL pipeline/
-     ├── transformation/
-            |__ Bronze_manufacturing.py
-            |__ Silver_manufacturing.py
-            |__ Gold_manufacturing.py
+     ├── Transformation/
+            |__ bronze_orders_sdp.py
+            |__ silver_orders_sdp.py
+            |__ gold_category_sales.py
+            |__ gold_city_sales.py
+            |__ gold_payment_analysis.py
+            |__ gold_product_sales.py
+            |__ gold_delivered_orders.py
 └── Images/                    # architecture, workspace structure and pipeline lineage
-|__ Validation/                # to check the records
-      |_ Bronze_validation
-      |_ Silver_validation
-      |_ Gold_validation
+|__ Dashboards/                # dashboards
+```
+## Project outcome:
 
 
 
