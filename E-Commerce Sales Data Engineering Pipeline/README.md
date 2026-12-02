@@ -38,7 +38,22 @@ The implementation is being developed using Lakeflow Spark Declarative Pipelines
 8. Orchestrate execution using Databricks Workflows.
 9. Build an AI/BI Dashboard.
 ## Project Structure:
-
+``` text
+E-Commerce Sales Data Engineering Pipeline/
+|
+├── README.md
+├── Data/
+     |_ e-commerce.csv                  # sample dataset
+├── ETL pipeline/
+     ├── transformation/
+            |__ Bronze_manufacturing.py
+            |__ Silver_manufacturing.py
+            |__ Gold_manufacturing.py
+└── Images/                    # architecture, workspace structure and pipeline lineage
+|__ Validation/                # to check the records
+      |_ Bronze_validation
+      |_ Silver_validation
+      |_ Gold_validation
 
 
 
