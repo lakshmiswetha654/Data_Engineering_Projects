@@ -56,13 +56,24 @@ E-Commerce Sales Data Engineering Pipeline/
 └── Images/                    # architecture, workspace structure and pipeline lineage
 |__ Dashboards/                # dashboards
 ```
+
+## Business insights:
+This project helps the organizations:
+- identify the sales with respect to category, city, product, payment etc.
+- Monitor the sales per city and category.
+- used to identify the city with high and low sales.
+- used to change the business plan to increase the revenue of the organization.
+- Compared actual sales with planned sales.
+- Improve the operational efficiency and reduce losses.
 ## Project outcome:
 - Developed a structured data processing workflow.
 - Implemented Bronze, Silver, Gold data layers.
 - Improved data consistency through transformation and validation.
 - Generated sales metrics.
 - Prepared structured datasets for business intelligence and reporting.
-## Business insights:
-- 
-
-
+## Conclusion:
+It is a beginner level project to understand the work of data engineer how he change the raw data into meaningful business insights. By implementing data pipeline with databricks, PySpark, and Delta Lake. By this the organization can monitor the sales, and improve the product quality, and also make data-driven decisions.
+## Author:
+**Lakshmi Swetha** Aspiring Data Engineer | Data Analytics Enthusiast
+- GitHub:
+- LinkedIn:
