@@ -27,7 +27,17 @@ The implementation is being developed using Lakeflow Spark Declarative Pipelines
 ### Gold layer:
 - Business aggregates and KPIs.
 - Tables: gold_city_sales, gold_category_sales, gold_product_sales, gold_payment_analysis, gold_order_summary, gold_sales_summary
-
+## Project Workflow:
+1. Ingest CSV file into Databricks.
+2. Preserve original source data in Bronze.
+3. Clean and standardize data in Silver.
+4. Apply practical data-quality validation.
+5. Separate valid and rejected records.
+6. Create Gold analytics tables.
+7. Build a Lakeflow SDP pipeline.
+8. Orchestrate execution using Databricks Workflows.
+9. Build an AI/BI Dashboard.
+## Project Structure:
 
 
 
