@@ -1,1 +1,54 @@
+# Fleet & Delivery Performance Analytics
+### End-to-End Data Engineering Project
+### Databricks · PySpark · Delta Lake · Lakeflow Spark Declarative Pipelines · Medallion Architecture · Databricks Workflows · AI/BI Dashboard
+## Project Overview
+- A courier company delivers parcels from three hubs in Delhi, Mumbai and Bengaluru. It uses bikes, vans and trucks, and its drivers deliver on city and intercity routes. Drivers, vehicles, routes and deliveries are recorded in four separate CSV files.
+- This project builds an automated data pipeline to ingest these files, clean and validate the records, generate delivery and fleet analytics, orchestrate processing, and deliver the results through a dashboard.
+## Business Problem:
+A company often misses its promised delivery times. Operations managers combine the files by hand, so three questions stay unanswered:
+- Which route usually leads to late delivery?
+- Which driver delivery late or fail to delivery the product, weather the experience of the driver matters?
+- Which vehicle or vehicle type are late?
+## Objectives:
+- Ingest the four CSV files into Databricks platform.
+- Preserve the original data into the bronze.
+- Clean and standardize the data in silver.
+- Separate the clean and rejected rows.
+- Apply data-quality validation.
+- Create gold tables.
+- Build lakeflow spark declarative pipeline.
+- Build AI/BI dashboard.
+## Technologies & stack:
+| Component | Used for |
+|-----------|-----------|
+| Databricks | Platform |
+| PySpark | Processing and Transformation |
+| Delta Lake | Storage |
+| Medallion Architecture (Bronze, Silver, Gold) | Architecture |
+| Pipeline | Lakeflow Spark Declarative Pipeline |
+|Orchestration | Databricks Workflows |
+| AI/BI dashboard | Reporting |
+## Medallion Architecture:
+### Bronze layer : Raw ingestion
+- Read all four source CSV files.
+- Autoloader.
+- Add ingestion timestamp.
+- Add source_file_name.
+- Store the results as Delta streaming tables.
+### Silver layer : Cleansing and validation
+- Clean and standardize the data type.
+- Trim the text and apply casing.
+- Count duplicate business keys.
+- Apply validation rules.
+- Add record_status and validation_reasons.
+### Gold layer : Delivery and Fleet Analytics
+- The Gold layer contains aggregated tables for reporting and dashboard development.
+- All Gold tables use validated Silver data.
+- Four tables are created for analysis:
+  1. gold_delivery_performance
+  2. gold_route_performance
+  3. gold_driver_performance
+  4. gold_vehicle_performance.
+## ETL Pipeline
+![ETL_Pipeline].(Images/logistic_pipeline_lineage.png)
 
