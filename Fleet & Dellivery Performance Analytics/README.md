@@ -50,5 +50,5 @@ A company often misses its promised delivery times. Operations managers combine 
   3. gold_driver_performance
   4. gold_vehicle_performance.
 ## ETL Pipeline
-![ETL_Pipeline].(Images/logistic_pipeline_lineage.png)
+![ETL_Pipeline](Images/logistic_pipeline.png)
 
