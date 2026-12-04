@@ -50,5 +50,31 @@ A company often misses its promised delivery times. Operations managers combine 
   3. gold_driver_performance
   4. gold_vehicle_performance.
 ## ETL Pipeline
-![ETL_Pipeline](Images/logistic_pipeline.png)
+![ETL_Pipeline](Images/Logistics_pipeline_lineage.png)
+## Project Workflow:
+1. Open Databricks.
+2. Navigate to Jobs & Pipelines.
+3. Select Create Pipeline.
+4. Enter the pipeline name: Fleet & Delivery Performance Analytics.
+5. Select Python as the pipeline language.
+6. Select the target catalog: logistics.
+7. Select the target schema: default.
+8. Add the Python source file containing all Bronze, Silver and Gold definitions.
+9. Select triggered execution for the initial project run.
+10. Start the pipeline.
+11. Navigate to jobs & pipeline.
+12. Selects jobs.
+13. Orchestrate the pipeline by creating the tasks to execute while running the pipeline.
+14. Build Dashboard using Databricks AI/BI Dashboard.
+## Business Insights:
+1. How many deliveries were made, and what share arrived on time?
+Total **4,291**: 4,154 delivered, 105 failed, **75%** deliveries are arrived on-time.
+2. How long are late deliveries delayed on average?
+Late deliveries delayed on average **231mins**.
+3. Do city or intercity routes cause more delays?
+**Intercity** routes causes more delay.
+4. How many delays are caused by vehicle breakdowns?
+**203** orders are delayed by vehicle breakdown.
+5. Does driver experience affect on-time delivery?
+**No** driver experience doesn't affect on-time delivery.
 
