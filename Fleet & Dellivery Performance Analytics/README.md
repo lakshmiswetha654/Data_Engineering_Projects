@@ -109,5 +109,7 @@ Late deliveries delayed on average **231mins**.
 Through this project I gained hands-on experience on creating the pipeline using medallion architecture and also understand the workflow of data engineer how there convert the raw data into clean and understandable business insights. 
 ## 👩‍💻Author
 **Lakshmi Swetha** Aspiring Data Engineer, Data Analytics enthusiast
-GitHub:🔗
-LinkedIn:🔗
+- GitHub:https://github.com/lakshmiswetha654
+- LinkedIn:https://www.linkedin.com/in/lakshmi-swetha-211148321/
+
+
